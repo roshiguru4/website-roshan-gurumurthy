@@ -101,7 +101,7 @@ export type Research = {
 export const research: Research[] = [
   {
     title: "Do brain-connectome graphs carry signal that propagation kernels can use?",
-    term: "Independent study, Prof. Neumann · Spring 2027",
+    term: "Independent study, Prof. Marion Neumann · Spring 2027",
     description:
       "A CSE independent study starting in January. The question: in brain connectome graphs — which regions are wired to which — does the wiring itself carry signal that graph propagation kernels can exploit beyond the raw node features, and do kernels use it more than GNNs do? I'll benchmark propagation, Weisfeiler-Lehman, and shortest-path kernels against GCN and GIN on NeuroGraph's HCP connectome datasets, using edge-threshold and edge-shuffle ablations to separate wiring from features.",
   },
