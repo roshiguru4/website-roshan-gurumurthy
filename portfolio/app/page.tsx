@@ -11,12 +11,11 @@ export default function Home() {
 
       <p>
         I&apos;m Roshan, a <Link href={links.developer}>developer</Link> and{" "}
-        <Link href={links.researcher}>researcher</Link>. I&apos;m studying CS and
-        Math at{" "}
+        <Link href={links.researcher}>researcher</Link> studying CS and Math at{" "}
         <a href={links.washu} target="_blank" rel="noopener noreferrer">
           WashU
-        </a>{" "}
-        and currently interning at{" "}
+        </a>
+        . Last summer I interned at{" "}
         <a href={links.schaeffler} target="_blank" rel="noopener noreferrer">
           Schaeffler
         </a>{" "}
@@ -39,6 +38,9 @@ export default function Home() {
         </li>
         <li>
           <Link href="/work/nephly">Nephly</Link>
+        </li>
+        <li>
+          <Link href="/work/fairground-park">Fairground Park trash map</Link>
         </li>
         <li>
           <Link href="/work/sp500-classifier">S&amp;P 500 risk classifier</Link>

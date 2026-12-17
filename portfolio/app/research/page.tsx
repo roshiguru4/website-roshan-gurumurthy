@@ -20,15 +20,21 @@ export default function Research() {
           Chien-Ju Ho Lab
         </a>{" "}
         at WashU, where we study human-AI interaction — how people engage with,
-        and decide when to trust, AI systems while making decisions.
+        and decide when to trust, AI systems while making decisions. Next
+        semester I&apos;m also starting two projects in graph machine learning
+        and biomedical imaging.
       </p>
 
       {research.map((r) => (
-        <section key={r.link} className="mb-10">
+        <section key={r.title} className="mb-10">
           <h2>
-            <a href={r.link} target="_blank" rel="noopener noreferrer">
-              {r.title}
-            </a>
+            {r.link ? (
+              <a href={r.link} target="_blank" rel="noopener noreferrer">
+                {r.title}
+              </a>
+            ) : (
+              r.title
+            )}
           </h2>
           <p>{r.description}</p>
           <p>{r.term}</p>

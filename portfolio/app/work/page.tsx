@@ -32,6 +32,14 @@ export default function Work() {
         I also do human-AI interaction research in the Ho Lab.{" "}
         <Link href="/research">See my research →</Link>
       </p>
+
+      <h1 className="mb-4 mt-10">Teaching</h1>
+
+      <p>
+        I TA for the WashU CS department — a Python data-science and ML studio
+        (NumPy, Pandas, PyTorch), plus weekly line-level review of intro Java
+        submissions.
+      </p>
     </main>
   );
 }
